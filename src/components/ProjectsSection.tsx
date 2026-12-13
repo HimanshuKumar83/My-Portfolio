@@ -33,7 +33,7 @@ const projects = [
     tags: ["Python", "TensorFlow", "CNN", "Streamlit", "Fast APIs", "Open-Meteo API", "LLM API", "NumPy", "Pandas"],
     github: "https://github.com/HimanshuKumar83/Plant-Doctor",
     demo: "https://plant-doctor-mm21.onrender.com/",
-    src: "/plant-doctor.png"
+    src: "/plant-doctor.jpg"
   },
   {
     title: "Brainstorm Connect - Web platform for Community, Clubs and Organizations",
