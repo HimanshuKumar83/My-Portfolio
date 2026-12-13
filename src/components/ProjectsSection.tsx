@@ -16,7 +16,7 @@ const projects = [
     ],
     tags: ["Python", "React", "FastAPI", "LangChain", "ChromaDB", "SentenceTransformers", "FAISS", "Gemini 2.5 Flash", "Tailwind"],
     github: "https://github.com/HimanshuKumar83/HealthGPT",
-    demo: "https://drive.google.com/file/d/1lsmOOE-sdoStSE4-6tM5dp5y_lIxAMHK/view?usp=sharing",
+    demo: "https://health-gpt-tau.vercel.app/",
     src: "/HealthGPT.png",
     
   },
@@ -30,7 +30,7 @@ const projects = [
     ],
     tags: ["Python", "TensorFlow", "CNN", "Streamlit", "Fast APIs", "Open-Meteo API", "LLM API", "NumPy", "Pandas"],
     github: "https://github.com/HimanshuKumar83/Plant-Doctor",
-    demo: "https://drive.google.com/file/d/1tW6eSkr4UVCp4dDYBwu1LSiOhAzkypfO/view?usp=sharing",
+    demo: "https://plant-doctor-mm21.onrender.com/",
     src: "/plant-doctor.png"
   },
   {

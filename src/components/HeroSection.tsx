@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const resumeUrl = "/12324047_Himanshu%20Kumar%20(1).pdf";
+const resumeUrl = "/Himanshu_Kumar_Resume.pdf";
 
 const HeroSection = () => {
   return (
@@ -61,7 +61,7 @@ const HeroSection = () => {
                 <a href="#contact">Get in Touch</a>
               </Button>
               <Button variant="outline" size="lg" asChild className="w-full sm:w-auto hover:border-primary hover:text-primary transition-all text-base">
-                <a href={resumeUrl} download className="flex items-center gap-2">
+                <a href={resumeUrl} download="Himanshu_Kumar_Resume.pdf" className="flex items-center gap-2">
                   <Download size={18} /> Download Resume
                 </a>
               </Button>

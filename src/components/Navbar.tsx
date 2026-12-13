@@ -34,8 +34,8 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="/12324047_Himanshu%20Kumar%20(1).pdf"
-            download
+            href="/Himanshu_Kumar_Resume.pdf"
+            download="Himanshu_Kumar_Resume.pdf"
             className="rounded-full border border-primary/40 px-3 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10"
           >
             Resume
@@ -77,8 +77,8 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="/12324047_Himanshu%20Kumar%20(1).pdf"
-                download
+                href="/Himanshu_Kumar_Resume.pdf"
+                download="Himanshu_Kumar_Resume.pdf"
                 onClick={() => setOpen(false)}
                 className="text-base font-medium text-primary transition-colors hover:text-primary"
               >

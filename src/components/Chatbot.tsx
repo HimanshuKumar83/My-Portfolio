@@ -40,7 +40,7 @@ const getBotResponse = (input: string): string => {
   }
 
   if (lowerInput.includes('cgpa') || lowerInput.includes('grade') || lowerInput.includes('score') || lowerInput.includes('percentage') || lowerInput.includes('marks')) {
-    return "Himanshu currently maintains a CGPA of 8.10/10 in his B.Tech at Lovely Professional University. He also scored 77.8% in his 12th board exams and 86% in 10th.";
+    return "Himanshu currently maintains a CGPA of 8.12/10 in his B.Tech at Lovely Professional University. He also scored 77.8% in his 12th board exams and 86% in 10th.";
   }
 
   if (lowerInput.includes('resume') || lowerInput.includes('cv')) {
