@@ -8,6 +8,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/u
 const projects = [
   {
     title: "Health GPT – Context-Aware AI Health Assistant using RAG & WHO Data",
+    period: "Mar' 2026 – May' 2026",
     description: "Developed a full-stack AI-powered healthcare assistant using Retrieval-Augmented Generation to answer medical queries grounded in WHO-verified documents, reducing hallucinations and improving response.",
     bulletPoints: [
       "Developed a full-stack AI-powered healthcare assistant using Retrieval-Augmented Generation to answer medical queries grounded in WHO-verified documents, reducing hallucinations and improving response.",
@@ -22,6 +23,7 @@ const projects = [
   },
   {
     title: "Plant Doctor – AI Powered Plant Disease Prediction and Smart Treatment Advisor",
+    period: "Nov' 2025 – Jan' 2026",
     description: "Developed an AI-powered web application that detects crop diseases from leaf images using a Convolutional Neural Network (CNN) and provides real-time treatment recommendations.",
     bulletPoints: [
       "Developed an AI-powered web application that detects crop diseases from leaf images using a Convolutional Neural Network (CNN) and provides real-time treatment recommendations.",
@@ -35,6 +37,7 @@ const projects = [
   },
   {
     title: "Brainstorm Connect - Web platform for Community, Clubs and Organizations",
+    period: "May' 2025 – Jun' 2025",
     description: "Developed a web-based platform enabling college clubs and communities to share announcements, updates, and manage memberships efficiently.",
     bulletPoints: [
       "Developed a web-based platform enabling college clubs and communities to share announcements, updates, and manage memberships efficiently.",
@@ -144,35 +147,20 @@ const ProjectsSection = () => {
                 transition={{ delay: i * 0.1 }}
                 className="group rounded-xl border border-border bg-card hover:border-primary/40 hover:box-glow transition-all duration-300 overflow-hidden flex flex-col h-full"
               >
-                <div className="w-full h-52 sm:h-60 overflow-hidden bg-muted/30 relative">
+                <div className="w-full h-52 sm:h-56 overflow-hidden bg-muted/30 relative border-b border-border/50">
                   <img
                     src={project.src}
                     alt={project.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  {project.hasVideoDemo && (
-                    <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <Button 
-                        size="sm" 
-                        className="gap-2 bg-primary hover:bg-primary/95 text-white font-medium"
-                        onClick={() => {
-                          setIsDemoOpen(true);
-                          setCurrentStepIndex(0);
-                          setProgress(0);
-                          setIsPlaying(true);
-                        }}
-                      >
-                        <Play size={16} fill="white" /> Play Video Demo
-                      </Button>
-                    </div>
-                  )}
                 </div>
                 <div className="p-6 flex flex-col flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors min-h-[56px] line-clamp-2">
+                  <span className="font-mono text-xs text-primary mb-2">{project.period}</span>
+                  <h3 className="text-lg sm:text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors line-clamp-2">
                     {project.title}
                   </h3>
                   
-                  <ul className="list-disc pl-5 text-sm sm:text-base text-muted-foreground mb-6 space-y-2 flex-1">
+                  <ul className="list-disc pl-5 text-sm text-muted-foreground mb-6 space-y-2 flex-1">
                     {project.bulletPoints.map((point, index) => (
                       <li key={index} className="leading-relaxed">
                         {point}
@@ -180,7 +168,7 @@ const ProjectsSection = () => {
                     ))}
                   </ul>
 
-                  <div className="flex flex-wrap gap-2 mb-6">
+                  <div className="flex flex-wrap gap-1.5 mb-6">
                     {project.tags.map((tag) => (
                       <Badge key={tag} variant="outline" className="text-xs py-0.5 px-2 border-primary/30 text-primary/80">
                         {tag}
@@ -188,33 +176,17 @@ const ProjectsSection = () => {
                     ))}
                   </div>
                   <div className="flex gap-3 mt-auto pt-4 border-t border-border/50">
-                    <Button size="sm" variant="outline" asChild className="border-border hover:border-primary/40">
+                    <Button size="sm" variant="outline" asChild className="flex-1 border-border hover:border-primary/40">
                       <a href={project.github} target="_blank" rel="noopener noreferrer">
                         <Github size={15} className="mr-1.5" /> Code
                       </a>
                     </Button>
-                    {project.hasVideoDemo ? (
-                      <Button 
-                        size="sm" 
-                        variant="default"
-                        className="bg-primary hover:bg-primary/90"
-                        onClick={() => {
-                          setIsDemoOpen(true);
-                          setCurrentStepIndex(0);
-                          setProgress(0);
-                          setIsPlaying(true);
-                        }}
-                      >
-                        <Play size={14} className="mr-1.5" fill="currentColor" /> Demo Video
+                    {project.demo && (
+                      <Button size="sm" variant="default" asChild className="flex-1">
+                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                          <ExternalLink size={15} className="mr-1.5" /> Live Demo
+                        </a>
                       </Button>
-                    ) : (
-                      project.demo && (
-                        <Button size="sm" variant="ghost" asChild className="hover:text-primary">
-                          <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                            <ExternalLink size={15} className="mr-1.5" /> Live Demo
-                          </a>
-                        </Button>
-                      )
                     )}
                   </div>
                 </div>

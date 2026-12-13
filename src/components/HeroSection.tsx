@@ -6,23 +6,23 @@ const resumeUrl = "/Himanshu_Kumar_Resume.pdf";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-12">
       {/* Grid bg */}
       <div className="absolute inset-0 bg-[linear-gradient(hsl(var(--primary)/0.03)_1px,transparent_1px),linear-gradient(90deg,hsl(var(--primary)/0.03)_1px,transparent_1px)] bg-[size:60px_60px]" />
       {/* Radial glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-primary/5 blur-[120px]" />
 
-      <div className="container max-w-none relative z-10 mx-auto w-full">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+      <div className="container relative z-10 mx-auto px-6 md:px-8 w-full">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           {/* Text Content */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center lg:text-left pt-8 lg:pt-0"
+            className="text-center lg:text-left pt-4 lg:pt-0"
           >
-            <p className="font-mono text-lg md:text-2xl text-primary mb-3">Hello, I'm</p>
-            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[7rem] font-bold mb-4 tracking-tight">
+            <p className="font-mono text-base md:text-lg text-primary mb-3">Hello, I'm</p>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-bold mb-4 tracking-tight leading-[1.1]">
               <motion.span
                 className="gradient-text inline-block"
                 initial="hidden"
@@ -49,10 +49,10 @@ const HeroSection = () => {
                 ))}
               </motion.span>
             </h1>
-            <p className="text-2xl sm:text-3xl md:text-5xl text-muted-foreground mb-4 font-medium">
+            <p className="text-xl sm:text-2xl md:text-3xl text-muted-foreground mb-4 font-medium">
               AI/ML Engineer & Full-Stack Developer
             </p>
-            <p className="max-w-2xl mx-auto lg:mx-0 text-muted-foreground/80 mb-8 leading-relaxed text-lg sm:text-xl md:text-2xl">
+            <p className="max-w-xl mx-auto lg:mx-0 text-muted-foreground/85 mb-8 leading-relaxed text-base sm:text-lg">
               I build practical AI solutions for healthcare, computer vision, and web products using Python, React, FastAPI, and modern ML tools.
             </p>
 
@@ -74,8 +74,8 @@ const HeroSection = () => {
               <a href="https://www.linkedin.com/in/himanshukumar011/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110">
                 <Linkedin size={26} />
               </a>
-              <a href="https://leetcode.com/u/Himanshu8320/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" className="w-[26px] h-[26px]" alt="LeetCode" />
+              <a href="https://leetcode.com/u/Himanshu8320/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110" aria-label="LeetCode">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" className="w-[24px] h-[24px] dark:invert opacity-75 hover:opacity-100 transition-opacity" alt="LeetCode" />
               </a>
               <a href="mailto:himanshukumarsingh454@gmail.com" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110">
                 <Mail size={26} />
@@ -125,11 +125,13 @@ const HeroSection = () => {
         </div>
 
         <motion.div
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
+          className="hidden md:flex absolute bottom-6 left-1/2 -translate-x-1/2"
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 2, repeat: Infinity }}
         >
-          <ArrowDown className="text-muted-foreground/50" size={20} />
+          <a href="#about" aria-label="Scroll to About section">
+            <ArrowDown className="text-muted-foreground/50 hover:text-primary transition-colors" size={20} />
+          </a>
         </motion.div>
       </div>
     </section>

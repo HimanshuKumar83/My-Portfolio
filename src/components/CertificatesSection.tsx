@@ -41,7 +41,7 @@ const certificates = [
 
 const CertificatesSection = () => {
   return (
-    <section className="py-20 md:py-24 bg-card/30">
+    <section id="certificates" className="py-20 md:py-24 bg-card/30">
       <div className="container mx-auto px-6 md:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ const CertificatesSection = () => {
           </h2>
           <div className="w-20 h-0.5 bg-primary/50 mb-10" />
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-8">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {certificates.map((cert, i) => (
               <motion.a
                 key={cert.title}
